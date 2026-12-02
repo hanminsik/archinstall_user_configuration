@@ -131,7 +131,6 @@
         "fcitx5-im",
         "fcitx5-qt",
         "ghostty",
-        "intel-media-driver",
         "kate",
         "kscreen",
         "linux-zen-headers",
@@ -144,7 +143,7 @@
         "spectacle",
         "sshfs",
         "sudo",
-        "ttf-nerd-fonts-symbols",
+        "ttf-nerd-fonts-symbols"
     ],
     "pacman_config": {
         "color": true,
