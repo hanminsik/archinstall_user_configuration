@@ -150,6 +150,7 @@
         "less",
         "linux-zen-headers",
         "lua-language-server",
+        "mold",
         "mpv",
         "obsidian",
         "openssh",
