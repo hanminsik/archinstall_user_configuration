@@ -164,6 +164,7 @@
         "timeshift",
         "ttf-nerd-fonts-symbols",
         "usbutils",
+        "wev",
         "wl-clipboard"
     ],
     "pacman_config": {
