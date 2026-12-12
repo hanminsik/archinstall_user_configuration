@@ -120,6 +120,7 @@
     "ntp": true,
     "packages": [
         "adwaita-fonts",
+        "anki",
         "base",
         "base-devel",
         "bluedevil",
