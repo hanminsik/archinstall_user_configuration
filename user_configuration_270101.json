@@ -27,10 +27,10 @@
         "uki": true
     },
     "custom_commands": [
-        "install -d -o minsik -g minsik /home/minsik/.local /home/minsik/.local/bin",
-        "curl -fsSL -o /home/minsik/.local/bin/setup_kde.sh https://raw.githubusercontent.com/hanminsik/archlinux-setup/refs/heads/main/setup_kde.sh",
-        "chown minsik:minsik /home/minsik/.local/bin/setup_kde.sh",
-        "chmod 755 /home/minsik/.local/bin/setup_kde.sh"
+        "install -d -o me -g me /home/me/.local /home/me/.local/bin",
+        "curl -fsSL -o /home/me/.local/bin/setup_kde.sh https://raw.githubusercontent.com/hanminsik/archlinux-setup/refs/heads/main/setup_kde.sh",
+        "chown me:me /home/me/.local/bin/setup_kde.sh",
+        "chmod 755 /home/me/.local/bin/setup_kde.sh"
     ],
     "disk_config": {
         "btrfs_options": {
