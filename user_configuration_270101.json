@@ -28,9 +28,9 @@
     },
     "custom_commands": [
         "install -d -o me -g me /home/me/.local /home/me/.local/bin",
-        "curl -fsSL -o /home/me/.local/bin/setup_kde.sh https://raw.githubusercontent.com/hanminsik/archlinux-setup/refs/heads/main/setup_kde.sh",
-        "chown me:me /home/me/.local/bin/setup_kde.sh",
-        "chmod 755 /home/me/.local/bin/setup_kde.sh"
+        "curl -fsSL -o /home/me/.local/bin/setup_270101.sh https://raw.githubusercontent.com/hanminsik/archlinux-setup/refs/heads/main/setup_270101.sh",
+        "chown me:me /home/me/.local/bin/setup_270101.sh",
+        "chmod 755 /home/me/.local/bin/setup_270101.sh"
     ],
     "disk_config": {
         "btrfs_options": {
