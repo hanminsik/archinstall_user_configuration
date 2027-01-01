@@ -152,6 +152,7 @@
         "less",
         "linux-zen-headers",
         "mpv",
+        "nvm",
         "obsidian",
         "openssh",
         "pacman-contrib",
