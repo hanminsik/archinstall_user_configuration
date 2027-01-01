@@ -126,7 +126,6 @@
         "bluedevil",
         "btop",
         "chezmoi",
-        "chromium",
         "cmake",
         "cronie",
         "dolphin",
@@ -175,7 +174,7 @@
     ],
     "pacman_config": {
         "color": true,
-        "parallel_downloads": 10
+        "parallel_downloads": 20
     },
     "profile_config": {
         "gfx_driver": "Intel (open-source)",
