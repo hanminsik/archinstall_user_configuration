@@ -151,8 +151,6 @@
         "lazygit",
         "less",
         "linux-zen-headers",
-        "lua-language-server",
-        "mold",
         "mpv",
         "obsidian",
         "openssh",
@@ -173,7 +171,7 @@
     ],
     "pacman_config": {
         "color": true,
-        "parallel_downloads": 5
+        "parallel_downloads": 10
     },
     "profile_config": {
         "gfx_driver": "Intel (open-source)",
