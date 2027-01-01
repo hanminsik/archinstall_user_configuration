@@ -124,6 +124,7 @@
         "base",
         "base-devel",
         "bluedevil",
+        "btop",
         "chezmoi",
         "chromium",
         "cmake",
